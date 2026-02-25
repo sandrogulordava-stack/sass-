@@ -18,9 +18,12 @@ body {
   border: rgb(51, 51, 51) 2px solid;
   border-radius: 10px;
   position: relative;
+  background-image: url(../img/gam.jpg);
+  background-size: cover;
 }
 .show-more:hover {
-  background: rgb(56, 56, 56);
+  background: linear-gradient(to right, rgba(255, 251, 0, 0.343), rgba(0, 0, 0, 0.3)), url(../img/gam.jpg);
+  background-size: cover;
   border: rgb(0, 0, 0) 2px solid;
   transform: translateY(2px);
   transition: 0.2s;
